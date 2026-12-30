@@ -1,61 +1,30 @@
-🧠 HTB Writeups — Juan Ignacio Ramiz Martinez
-<p align="center"> <b>Offensive Security · Active Directory · Web Exploitation</b><br> Technical writeups of <b>retired Hack The Box machines</b> </p> <p align="center"> <img src="https://img.shields.io/badge/HTB-Writeups-red?style=for-the-badge&logo=hackthebox"> <img src="https://img.shields.io/badge/Focus-Offensive%20Security-black?style=for-the-badge"> <img src="https://img.shields.io/badge/Status-Active-green?style=for-the-badge"> </p>
-📊 Stats
-Category	Count
-Machines Completed	2
-Writeups Published	2
-Active Directory	1
-Linux Targets	1
-📌 About
+# Writeups de Hack The Box
 
-This repository contains technical writeups of retired Hack The Box machines.
+Writeups técnicos de **máquinas retiradas** de Hack The Box, con metodología paso a paso: reconocimiento, enumeración, explotación y post-explotación.
 
-✔ Real-world attack techniques
-✔ Clear methodology
-✔ Reproducible steps
-✔ Professional documentation
+Todas las actividades se realizaron en entornos legales y controlados. Estos writeups cubren **solo máquinas retiradas**, cuya publicación permiten las reglas de Hack The Box. No se publican flags ni credenciales.
 
-All activities were performed in legal and controlled environments.
+## Máquinas
 
-🧭 Methodology
+| # | Máquina | SO | Dificultad | Temas | Writeup |
+|---|---------|----|-----------|-------|---------|
+| 1 | **Support** | Windows | Easy | SMB, análisis de binario .NET, LDAP, RBCD | [Ver](https://nacho-sudo.github.io/htb-writeups/support/) |
+| 2 | **AirTouch** | Linux | Medium | SNMP, WPA, Aircrack-ng, web, Evil Twin | [Ver](https://nacho-sudo.github.io/htb-writeups/AirTouch/AirTouch.html) |
+| 3 | **Signed** | Windows | Medium | MSSQL, NTLMv2, Silver Ticket | [Ver](https://nacho-sudo.github.io/htb-writeups/Signed/signed-writeup.html) |
+| 4 | **Snapped** | Linux | Hard | Nginx UI, descifrado de backup, LPE | [Ver](https://nacho-sudo.github.io/htb-writeups/Snapped/) |
 
-Each machine follows a structured workflow:
+## Metodología
 
-1. Machine Information
-2. Reconnaissance      → Host discovery + Port scanning
-3. Enumeration         → Services, shares, directories
-4. Exploitation        → Initial foothold
-5. Post-Exploitation   → Privilege escalation
-6. Summary             → Attack path + flags
-🖥️ Machines
-🟢 Easy
+Cada máquina sigue un flujo estructurado:
 
-## 🖥️ Machines
+1. Información de la máquina
+2. Reconocimiento (descubrimiento de host y escaneo de puertos)
+3. Enumeración (servicios, recursos compartidos, directorios)
+4. Explotación (acceso inicial)
+5. Post-explotación (escalada de privilegios)
+6. Resumen (cadena de ataque)
 
-### 🟢 Easy
+## Contacto
 
-| #  | Machine     | OS      | Category         | Techniques                     | Link                                                       |
-| -- | ----------- | ------- | ---------------- | ------------------------------ | ---------------------------------------------------------- |
-| 01 | **Support** | Windows | Active Directory | SMB · .NET · XOR · LDAP · RBCD | [View](https://nacho-sudo.github.io/htb-writeups/support/) |
-
----
-
-### 🟡 Medium
-
-| #  | Machine      | OS    | Category             | Techniques                                 | Link                                                                     |
-| -- | ------------ | ----- | -------------------- | ------------------------------------------ | ------------------------------------------------------------------------ |
-| 02 | **AirTouch** | Linux | WiFi / Network / Web | SNMP · WPA · Aircrack-ng · Web · Evil Twin | [View](https://nacho-sudo.github.io/htb-writeups/AirTouch/AirTouch.html) |
-
----
-
-### 🔴 Hard
-
-Coming soon...
-
-These writeups only cover retired Hack The Box machines.
-
-Publishing active machine solutions violates HTB Terms of Service.
-
-📬 Contact
-<p align="center"> <a href="mailto:juanignacioramizmartinez@gmail.com"> <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"> </a> <a href="https://github.com/Nacho-Sudo"> <img src="https://img.shields.io/badge/GitHub-Nacho--Sudo-black?style=for-the-badge&logo=github"> </a> <a href="https://app.hackthebox.com/users/2705371"> <img src="https://img.shields.io/badge/HackTheBox-Profile-green?style=for-the-badge&logo=hackthebox"> </a> </p>
-<p align="center"> <b>“Break systems. Understand them. Secure them.”</b> </p>
+- Portfolio: https://nacho-sudo.github.io/
+- Hack The Box: https://app.hackthebox.com/users/2705371
